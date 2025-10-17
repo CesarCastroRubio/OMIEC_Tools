@@ -1,0 +1,5 @@
+Usage Examples:
+
+# Fit tightbinding hamiltonian
+python extract_t_epsilon_min.py <FILE> <ReflectionParamter> <-2 is usually ID of start HOMO band> <ID end HOMO band> <ID start 2nd main band> <ID end 2nd main band>
+python extract_t_epsilon_min.py bands_l3_p1.dat 4 -2 -3 -8 -9

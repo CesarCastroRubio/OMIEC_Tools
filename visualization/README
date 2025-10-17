@@ -1,0 +1,19 @@
+Usage Examples:
+
+(plt.show is turned on by default)
+
+# 2D scattering plots
+python plot_xray_2d.py <FILE>
+python plot_xray_2d.py Sq_direct_cuda_avg_2d_avg_backbone_l4_p4.dat
+
+# 1D scattering plots (transformed for peak extraction)
+python plot_xray_1d.py <FILE> <N_gaussians> <q_min> <q_max> 
+python plot_xray_1d.py ../../data/scattering_data/Sq_direct_cuda_avg_1d_avg_backbone_l4_p4.dat 5 0.0 3.9
+
+# plot density of states
+python plot_dos.py <FILE>
+python plot_dos.py ../../data/density_of_states/dos_l4_p4.out
+
+# plot capacitance figures
+python plot_capacitance.py <DOS_FILE> <Experimental_Data> <Simulated_Data>
+python plot_capacitance.py ../../data/density_of_states/l4_p4_b3lyp/capacitance.dat ../../data/experimental_data/experimental_data_cleaned.csv ../../data/density_of_states/simulated_capacitance_b3lyp.csv

@@ -1,0 +1,5 @@
+Usage Examples:
+
+# Extract Capacitance. The onset voltage is automatically extracted
+python capacitance.py <FILE> <Volume> <Fermi_Level (not needed now but kept)> <Integrate from E {-E_low,0}> <print C at this offset voltage>
+python capacitance.py dos_l4_p2.out 31507.77200000 -3.61915333 -3.5 -0.275
